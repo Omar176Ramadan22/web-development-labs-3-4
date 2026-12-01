@@ -1,0 +1,11 @@
+{
+  "name": "lab4-todo-app",
+  "version": "1.0.0",
+  "description": "CSE343 Lab 4 - Todo App in TypeScript",
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
